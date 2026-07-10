@@ -42,24 +42,45 @@ Social-Network-Recommendation-System/
 
 ## How to Run
 
-Clone the repository:
+### Prerequisites
+
+- Python 3.x installed on your system
+
+### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/social-network-recommendation-system.git
+git clone https://github.com/sumit-lalwani/Social-network-recommendation-system.git
 ```
 
-Go to the project folder:
+### Navigate to the project folder
 
 ```bash
-cd social-network-recommendation-system
+cd Social-network-recommendation-system
 ```
 
-Run the scripts:
+### Run the programs
+
+Load data:
 
 ```bash
 python 01_load_data.py
+```
+
+Clean the dataset:
+
+```bash
 python 02_clean_data.py
+```
+
+Find people you may know:
+
+```bash
 python 03_people_you_may_know.py
+```
+
+Recommend pages:
+
+```bash
 python 04_pages_you_might_like.py
 ```
 
